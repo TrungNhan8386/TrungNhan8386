@@ -8,11 +8,11 @@
 
 ---
 
-### 👋 Giới thiệu
+### 👋 About Me
 
-- 🎓 Sinh viên ngành Công nghệ thông tin tại **HCMUS** (Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM)
-- 🌱 Đang học và thực hành: phát triển web, học máy, hệ điều hành, mạng máy tính
-- 📫 Liên hệ: [nttnhan2k6@gmail.com](mailto:nttnhan2k6@gmail.com)
+- 🎓 Information Technology student at **HCMUS** (University of Science, VNU-HCM)
+- 🌱 Currently learning and practicing: web development, machine learning, operating systems, computer networks
+- 📫 Reach me at: [nttnhan2k6@gmail.com](mailto:nttnhan2k6@gmail.com)
 
 ---
 
@@ -24,12 +24,17 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-141321?style=for-the-badge&logo=javascript&logoColor=f8d847)
 ![TypeScript](https://img.shields.io/badge/TypeScript-141321?style=for-the-badge&logo=typescript&logoColor=a9fef7)
 ![C](https://img.shields.io/badge/C-141321?style=for-the-badge&logo=c&logoColor=fe428e)
+![C++](https://img.shields.io/badge/C++-141321?style=for-the-badge&logo=cplusplus&logoColor=a9fef7)
+![Java](https://img.shields.io/badge/Java-141321?style=for-the-badge&logo=openjdk&logoColor=f8d847)
+![SQL](https://img.shields.io/badge/SQL-141321?style=for-the-badge&logo=postgresql&logoColor=fe428e)
 
 #### 🧰 Tools
 
 ![Git](https://img.shields.io/badge/Git-141321?style=for-the-badge&logo=git&logoColor=fe428e)
 ![GitHub](https://img.shields.io/badge/GitHub-141321?style=for-the-badge&logo=github&logoColor=a9fef7)
 ![Jira](https://img.shields.io/badge/Jira-141321?style=for-the-badge&logo=jira&logoColor=f8d847)
+![Docker](https://img.shields.io/badge/Docker-141321?style=for-the-badge&logo=docker&logoColor=a9fef7)
+![Ollama](https://img.shields.io/badge/Ollama-141321?style=for-the-badge&logo=ollama&logoColor=ffffff)
 ![Supabase](https://img.shields.io/badge/Supabase-141321?style=for-the-badge&logo=supabase&logoColor=a9fef7)
 ![Vercel](https://img.shields.io/badge/Vercel-141321?style=for-the-badge&logo=vercel&logoColor=ffffff)
 ![QEMU](https://img.shields.io/badge/QEMU-141321?style=for-the-badge&logo=qemu&logoColor=fe428e)
@@ -52,7 +57,7 @@
 
 ---
 
-### 🚀 Dự án nổi bật
+### 🚀 Featured Projects
 
 #### 🎤 [InterviewBuddy](https://github.com/TrungNhan8386/InterviewBuddy)
 
@@ -60,9 +65,9 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TrungNhan8386&repo=InterviewBuddy&theme=radical&hide_border=true" alt="InterviewBuddy" />
 </a>
 
-- **Mô tả:** Ứng dụng web phỏng vấn thử bằng AI cho người tìm việc và thực tập. Người dùng cung cấp mô tả công việc (JD) và CV, AI phỏng vấn theo đúng vị trí, hỏi câu hỏi nối tiếp, chấm điểm từng câu trả lời theo rubric cố định, giải thích điểm yếu và gợi ý câu hỏi luyện tập. Hỗ trợ trả lời bằng giọng nói hoặc văn bản, tiếng Việt và tiếng Anh.
-- **Vai trò:** Thành viên nhóm 3 (đồ án môn Nhập môn Công nghệ phần mềm), phụ trách khung dự án, cơ sở dữ liệu, kiến trúc hệ thống và review/merge pull request.
-- **Công nghệ:** `Next.js` · `TypeScript` · `Tailwind CSS` · `Supabase (PostgreSQL + RLS)` · `Gemini API` · `Web Speech API` · `Vercel`
+- **Description:** An AI mock-interview web app for job and internship seekers. Users provide a job description (JD) and a CV, and the AI interviews them for that specific role, asks follow-up questions, scores each answer against a fixed rubric, explains weaknesses, and suggests targeted practice questions. Answers can be spoken or typed, in Vietnamese or English.
+- **Role:** Member of Group 3 (course project for Introduction to Software Engineering). Responsible for the project skeleton, database, system architecture, and pull request reviews/merges.
+- **Tech:** `Next.js` · `TypeScript` · `Tailwind CSS` · `Supabase (PostgreSQL + RLS)` · `Gemini API` · `Web Speech API` · `Vercel`
 
 #### 📈 [Kalman Online Classification](https://github.com/TrungNhan8386/kalman-online-classification)
 
@@ -70,9 +75,9 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TrungNhan8386&repo=kalman-online-classification&theme=radical&hide_border=true" alt="kalman-online-classification" />
 </a>
 
-- **Mô tả:** Tái hiện bài báo ICLR 2024 *"Kalman Filter for Online Classification of Non-Stationary Data"*. Cài đặt bộ lọc Kalman để học trọng số bộ phân loại theo thời gian thực trên luồng dữ liệu thay đổi phân phối (CIFAR-100, đặc trưng ResNet-18), so sánh với baseline SGD trực tuyến, tìm siêu tham số bằng grid search và xuất bảng, biểu đồ đối chiếu với kết quả của bài báo.
-- **Vai trò:** Thành viên nhóm 4 (đồ án môn Nhập môn Học máy).
-- **Công nghệ:** `Python` · `PyTorch` · `Hugging Face datasets` · `Weights & Biases` · `NumPy` · `Matplotlib` · `pytest`
+- **Description:** A reproduction of the ICLR 2024 paper *"Kalman Filter for Online Classification of Non-Stationary Data"*. Implements a Kalman filter that learns classifier weights online from a data stream whose distribution shifts over time (CIFAR-100 with ResNet-18 features), compares it against an online SGD baseline, tunes hyperparameters with grid search, and generates tables and figures to compare against the paper's results.
+- **Role:** Member of Team 4 (course project for Introduction to Machine Learning).
+- **Tech:** `Python` · `PyTorch` · `Hugging Face datasets` · `Weights & Biases` · `NumPy` · `Matplotlib` · `pytest`
 
 #### 🎞️ [CN Project WebSocket](https://github.com/TrungNhan8386/CN_Project_WebSocket)
 
@@ -80,9 +85,9 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TrungNhan8386&repo=CN_Project_WebSocket&theme=radical&hide_border=true" alt="CN_Project_WebSocket" />
 </a>
 
-- **Mô tả:** Đồ án môn Mạng máy tính: hệ thống server và client truyền phát video MJPEG. Client có giao diện với các nút Setup, Play, Pause, Teardown để điều khiển phiên phát video từ server.
-- **Vai trò:** Thành viên thực hiện đồ án môn Mạng máy tính.
-- **Công nghệ:** `Python` · `Socket` · `Tkinter` · `MJPEG`
+- **Description:** A computer networks course project: a server and client system that streams MJPEG video. The client has a GUI with Setup, Play, Pause, and Teardown buttons to control a video streaming session from the server.
+- **Role:** Project member (Computer Networks course).
+- **Tech:** `Python` · `Socket` · `Tkinter` · `MJPEG`
 
 #### 🖥️ [OS Project 2026 (xv6)](https://github.com/TrungNhan8386/OS_Project_2026)
 
@@ -90,9 +95,9 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TrungNhan8386&repo=OS_Project_2026&theme=radical&hide_border=true" alt="OS_Project_2026" />
 </a>
 
-- **Mô tả:** Đồ án môn Hệ điều hành trên xv6, hệ điều hành giảng dạy theo phong cách Unix v6 chạy trên kiến trúc RISC-V đa xử lý, biên dịch và chạy giả lập bằng QEMU.
-- **Vai trò:** Thành viên thực hiện đồ án môn Hệ điều hành.
-- **Công nghệ:** `C` · `RISC-V toolchain` · `QEMU` · `Make`
+- **Description:** An Operating Systems course project built on xv6, a teaching operating system in the style of Unix v6 that runs on RISC-V multiprocessors, compiled and run in the QEMU emulator.
+- **Role:** Project member (Operating Systems course).
+- **Tech:** `C` · `RISC-V toolchain` · `QEMU` · `Make`
 
 ---
 
@@ -113,11 +118,25 @@
 
 ---
 
-### 📈 Hoạt động
+### 📈 Activity
 
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=TrungNhan8386&theme=redical&hide_border=true" alt="activity graph" />
+
+</div>
+
+---
+
+### 📬 Get in Touch
+
+<div align="center">
+
+<a href="mailto:nttnhan2k6@gmail.com"><img src="https://img.shields.io/badge/Email-141321?style=for-the-badge&logo=gmail&logoColor=fe428e" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-141321?style=for-the-badge&logo=linkedin&logoColor=a9fef7" alt="LinkedIn" /></a>
+<a href="https://www.facebook.com/YOUR_FACEBOOK_ID"><img src="https://img.shields.io/badge/Facebook-141321?style=for-the-badge&logo=facebook&logoColor=f8d847" alt="Facebook" /></a>
+
+**nttnhan2k6@gmail.com**
 
 </div>
 
