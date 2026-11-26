@@ -11,7 +11,7 @@
 ### 👋 About Me
 
 - 🎓 Information Technology student at **HCMUS** (University of Science, VNU-HCM)
-- 🌱 Currently learning and practicing: web development, machine learning, operating systems, computer networks
+- 🌱 Currently learning and practicing: Software Engineering
 - 📫 Reach me at: [nttnhan2k6@gmail.com](mailto:nttnhan2k6@gmail.com)
 
 ---
@@ -133,10 +133,8 @@
 <div align="center">
 
 <a href="mailto:nttnhan2k6@gmail.com"><img src="https://img.shields.io/badge/Email-141321?style=for-the-badge&logo=gmail&logoColor=fe428e" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-141321?style=for-the-badge&logo=linkedin&logoColor=a9fef7" alt="LinkedIn" /></a>
-<a href="https://www.facebook.com/YOUR_FACEBOOK_ID"><img src="https://img.shields.io/badge/Facebook-141321?style=for-the-badge&logo=facebook&logoColor=f8d847" alt="Facebook" /></a>
-
-**nttnhan2k6@gmail.com**
+<a href="https://www.linkedin.com/in/nguyen-tran-trung-nhan-27268936a/"><img src="https://img.shields.io/badge/LinkedIn-141321?style=for-the-badge&logo=linkedin&logoColor=a9fef7" alt="LinkedIn" /></a>
+<a href="https://www.facebook.com/nguyen.t.nhan.98096/"><img src="https://img.shields.io/badge/Facebook-141321?style=for-the-badge&logo=facebook&logoColor=f8d847" alt="Facebook" /></a>
 
 </div>
 
